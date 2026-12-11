@@ -19,9 +19,9 @@
 export const proyectos = [
   {
     id: 'p1',
-    titulo: 'Plataforma de Reserva de Canchas',
+    titulo: 'Plataforma de reserva de canchas',
     descripcion:
-      'SPORTRA es una plataforma digital que conecta a deportistas con complejos deportivos para facilitar el descubrimiento y la reserva de canchas. Reúne en un solo espacio la búsqueda de instalaciones, la consulta de disponibilidad y la gestión de solicitudes, mientras brinda a los complejos herramientas para administrar sus espacios y horarios. Su enfoque web y móvil simplifica la coordinación entre quienes buscan un espacio para practicar deporte y quienes lo ofrecen.',
+      'SPORTRA es una plataforma web y móvil que conecta a deportistas con complejos deportivos y facilita la búsqueda y reserva de canchas. En este proyecto personal participé desde la planificación y el diseño hasta la implementación. La solución reúne la búsqueda de instalaciones, la consulta de disponibilidad y la gestión de solicitudes, además de herramientas para que cada complejo administre sus espacios y horarios.',
     tecnologias: ['Vue.js', 'TypeScript', 'Ionic', 'Laravel', 'PHP', 'SQLite', 'MySQL', 'Laravel Reverb'],
     tipo: 'personal',
     urlDemo: '',
@@ -39,7 +39,7 @@ export const proyectos = [
     id: 'p2',
     titulo: 'Aplicación E-commerce para Tienda de Ropa',
     descripcion:
-      'Aplicación orientada a la gestión de ventas y operaciones comerciales, con desarrollo de componentes frontend y backend. Modelado y gestión de información mediante PostgreSQL, integración de servicios vía Web API, y configuración de base de datos en entorno virtualizado con esquema de conexión remota entre distintas terminales.',
+      'Proyecto académico de comercio electrónico para una tienda de ropa, enfocado en la gestión de ventas y operaciones comerciales. Participé en el desarrollo de componentes frontend y backend, el modelado de datos en PostgreSQL, la integración de servicios mediante Web API y la configuración de una base de datos en un entorno virtualizado con conexiones remotas entre terminales.',
     tecnologias: ['ASP.NET Core', 'PostgreSQL', 'Web API', 'C#'],
     tipo: 'academico',
     urlDemo: '',
@@ -53,7 +53,7 @@ export const proyectos = [
     id: 'p3',
     titulo: 'Implementación de Sistema de Telefonía IP',
     descripcion:
-      'Configuración de un entorno de telefonía IP en máquinas virtuales. Implementación de servidor de llamadas y gestión de parámetros mediante Webmin, integración de clientes para simulación de llamadas entre entornos virtualizados, y aplicación práctica de conceptos de infraestructura, servicios y comunicación en red.',
+      'Proyecto académico de telefonía IP montado en máquinas virtuales. Participé en la planificación y configuración del servidor de llamadas, la administración de parámetros mediante Webmin y la integración de clientes para simular llamadas entre entornos virtualizados. El trabajo aplica conceptos de redes, infraestructura y servicios.',
     tecnologias: ['VoIP', 'Webmin', 'Máquinas virtuales'],
     tipo: 'academico',
     urlDemo: '',
@@ -64,9 +64,9 @@ export const proyectos = [
   },
   {
     id: 'p4',
-    titulo: 'Sistema de Gestión para Pequeños Comercios',
+    titulo: 'Sistema de gestión para pequeños comercios',
     descripcion:
-      'Aplicación web para gestión de inventario y ventas de pequeños comercios, con módulos de inventario, ventas, dashboard y reportes. Backend en Laravel bajo arquitectura de controladores, servicios y modelos, integrado con el frontend mediante API. Implementación de autenticación, control de acceso y aislamiento de información entre comercios, usando Git y Docker durante el desarrollo.',
+      'NexusStore es una aplicación web personal para gestionar inventario y ventas en pequeños comercios. Participé desde la planificación hasta la implementación de sus módulos de inventario, ventas, panel y reportes. El backend Laravel, organizado en controladores, servicios y modelos, se integra con el frontend Vue mediante una API; también incorpora autenticación, control de acceso y separación de datos por comercio. Usé Git y Docker durante el desarrollo.',
     tecnologias: ['Laravel', 'Vue.js', 'MySQL', 'Git', 'Docker'],
     tipo: 'personal',
     urlDemo: '',
@@ -85,9 +85,9 @@ export const proyectos = [
   },
   {
     id: 'p5',
-    titulo: 'Sistema de Estimación de Peso de Bovinos',
+    titulo: 'Estimación de peso bovino',
     descripcion:
-      'Sistema para estimar el peso de bovinos a partir de imágenes, con backend en Laravel integrado al frontend en Vue.js mediante API. Incorpora un módulo en Python para el procesamiento/estimación con IA y una app en Android Studio para captura en campo. Uso de Docker y Git durante el desarrollo y mantenimiento del proyecto.',
+      'Proyecto académico para estimar el peso de bovinos a partir de imágenes. Participé en la planificación y desarrollo de una solución que integra un frontend Vue.js, un backend Laravel conectado mediante API, un módulo Python de procesamiento y estimación con IA, y una aplicación Android Studio para capturar imágenes en campo. Se utilizaron Docker y Git durante el desarrollo.',
     tecnologias: ['Laravel', 'Vue.js', 'MySQL', 'Docker', 'Python', 'Android Studio'],
     tipo: 'academico',
     urlDemo: '',
@@ -113,7 +113,7 @@ export const proyectos = [
     id: 'p6',
     titulo: 'Guía Turística Multimedia de Costa Rica',
     descripcion:
-      'Aplicación web interactiva que permite explorar destinos turísticos de Costa Rica a través de imágenes, audio, video y datos estructurados. Desarrollada íntegramente con tecnologías nativas del navegador: HTML5, CSS3, JavaScript ES6+ y la API de Web Components.',
+      'Proyecto académico desarrollado para explorar destinos turísticos de Costa Rica mediante imágenes, audio, video y datos estructurados. Construí la aplicación con tecnologías nativas del navegador —HTML5, CSS3, JavaScript ES6+ y Web Components—, organizando el contenido en una experiencia web interactiva.',
     tecnologias: ['HTML5', 'CSS3', 'JavaScript'],
     tipo: 'academico',
     urlDemo: 'https://manueleguzg.github.io/Gu-a-Tur-stica-Multimedia-de-Costa-Rica/',
@@ -133,7 +133,7 @@ export const proyectos = [
     id: 'p7',
     titulo: 'Cancionero Digital',
     descripcion:
-      'Aplicación web multimedia desarrollada con Vue.js para la gestión y presentación del repertorio musical de la Iglesia del Norte.',
+      'Proyecto académico desarrollado con Vue.js para gestionar y presentar el repertorio musical de la Iglesia del Norte. La aplicación web multimedia organiza las canciones y facilita su consulta desde una interfaz digital.',
     tecnologias: ['Vue.js'],
     tipo: 'academico',
     urlDemo: 'https://manueleguzg.github.io/Norte-Song/',

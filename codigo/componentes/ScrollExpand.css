@@ -1,0 +1,144 @@
+.scroll-expand {
+  position: relative;
+  width: 100%;
+}
+
+.scroll-expand--scroller {
+  height: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  overscroll-behavior: contain;
+}
+
+.scroll-expand--scroller::-webkit-scrollbar {
+  display: none;
+}
+
+.scroll-expand__track {
+  position: relative;
+  width: 100%;
+}
+
+.scroll-expand__stage {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  overflow: hidden;
+  background: #050505;
+  isolation: isolate;
+}
+
+.project-scroll-expand .scroll-expand__stage::after {
+  position: absolute;
+  z-index: 1;
+  inset: 78% 0 0;
+  background: linear-gradient(to bottom, rgba(5, 5, 5, 0), #050505);
+  content: '';
+  pointer-events: none;
+}
+
+.scroll-expand__frame {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  clip-path: inset(21% 29% 21% 29% round 24px);
+  will-change: clip-path;
+}
+
+.scroll-expand__media {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(1) brightness(0.32);
+  transform-origin: center;
+  will-change: transform;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.scroll-expand__veil {
+  position: absolute;
+  inset: 0;
+  background: #050505;
+  opacity: 0.58;
+  pointer-events: none;
+}
+
+.scroll-expand__title {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 7%;
+  pointer-events: none;
+  will-change: opacity;
+}
+
+.scroll-expand__split-text {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  color: #F2F2F2;
+  font-size: clamp(1.75rem, 6.5vw, 5.25rem);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.08;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+  text-shadow: 0 1px 5px rgba(5, 5, 5, 0.3);
+  pointer-events: none;
+}
+
+.scroll-expand__split-text .split-char {
+  display: inline-block;
+}
+
+.scroll-expand__hint {
+  position: absolute;
+  z-index: 2;
+  right: 0;
+  bottom: max(1.5rem, env(safe-area-inset-bottom));
+  left: 0;
+  color: #F2F2F2;
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.16em;
+  text-align: center;
+  text-transform: uppercase;
+  opacity: 0.78;
+  pointer-events: none;
+  will-change: opacity, transform;
+}
+
+@media (max-width: 639px) {
+  .scroll-expand__frame {
+    clip-path: inset(22% 18% round 18px);
+  }
+
+  .scroll-expand__title {
+    padding-inline: 8%;
+  }
+}
+
+.project-scroll-expand {
+  z-index: 1;
+}
+
+.project-scroll-expand .scroll-expand__frame {
+  box-shadow: 0 24px 80px rgba(5, 5, 5, 0.48);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-expand__frame,
+  .scroll-expand__media,
+  .scroll-expand__title,
+  .scroll-expand__hint {
+    will-change: auto;
+  }
+}

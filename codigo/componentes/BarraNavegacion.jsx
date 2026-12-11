@@ -99,42 +99,42 @@ export default function BarraNavegacion() {
               </li>
             ) : (
               <>
-            <li>
-              <Link
-                to="/"
-                onClick={(event) => {
-                  event.preventDefault()
-                  if (esPerfilGeneral) solicitarTransicionPerfil('/')
-                  else irASeccion('inicio')
-                }}
-                className={`nav-vista relative block px-3 py-2 font-mono text-xs tracking-wide rounded-full transition-colors duration-300 ${location.pathname === '/' ? (esPerfilGeneral ? 'text-ink' : 'text-ink') : (esPerfilGeneral ? 'nav-link--claro' : 'text-muted hover:text-paper')}`}
-              >
-                {location.pathname === '/' && <span className="nav-pill absolute inset-0 rounded-full bg-paper -z-10" />}
-                {t('nav.home')}
-              </Link>
-            </li>
-            <li>
-              <Link
-                to="/perfil-general"
-                onClick={(event) => {
-                  event.preventDefault()
-                  if (!esPerfilGeneral) solicitarTransicionPerfil('/perfil-general')
-                }}
-                className={`nav-vista relative block px-3 py-2 font-mono text-xs tracking-wide rounded-full transition-colors duration-300 ${location.pathname === '/perfil-general' ? (esPerfilGeneral ? 'nav-pill-link-claro' : 'text-ink') : (esPerfilGeneral ? 'nav-link--claro' : 'text-muted hover:text-paper')}`}
-              >
-                {location.pathname === '/perfil-general' && <span className={`nav-pill absolute inset-0 rounded-full -z-10 ${esPerfilGeneral ? 'bg-ink' : 'bg-paper'}`} />}
-                {t('nav.generalProfile')}
-              </Link>
-            </li>
-            <li className="nav-context-divider" aria-hidden="true" />
-            {seccionesContextuales.map((seccion) => (
-              <li key={seccion.id}>
-                <button type="button" className={`nav-link relative px-3 py-2 font-mono text-[11px] tracking-wide rounded-full transition-colors duration-300 ${esPerfilGeneral ? (idActivo === seccion.id ? 'text-ink bg-pizarra/20' : 'nav-link--claro') : (idActivo === seccion.id ? 'text-ink' : 'text-muted hover:text-paper')}`} onClick={() => irASeccion(seccion.id)}>
-                  {idActivo === seccion.id && !esPerfilGeneral && <span className="nav-pill absolute inset-0 rounded-full bg-paper -z-10" />}
-                  {t(`nav.${seccion.etiqueta}`)}
-                </button>
+              <li>
+                <Link
+                  to="/"
+                  onClick={(event) => {
+                    event.preventDefault()
+                    if (esPerfilGeneral) solicitarTransicionPerfil('/')
+                    else irASeccion('inicio')
+                  }}
+                  className={`nav-vista relative block px-3 py-2 font-mono text-xs tracking-wide rounded-full transition-colors duration-300 ${location.pathname === '/' ? (esPerfilGeneral ? 'text-ink' : 'text-ink') : (esPerfilGeneral ? 'nav-link--claro' : 'text-muted hover:text-paper')}`}
+                >
+                  {location.pathname === '/' && <span className="nav-pill absolute inset-0 rounded-full bg-paper -z-10" />}
+                  {t('nav.home')}
+                </Link>
               </li>
-            ))}
+              <li>
+                <Link
+                  to="/perfil-general"
+                  onClick={(event) => {
+                    event.preventDefault()
+                    if (!esPerfilGeneral) solicitarTransicionPerfil('/perfil-general')
+                  }}
+                  className={`nav-vista relative block px-3 py-2 font-mono text-xs tracking-wide rounded-full transition-colors duration-300 ${location.pathname === '/perfil-general' ? (esPerfilGeneral ? 'nav-pill-link-claro' : 'text-ink') : (esPerfilGeneral ? 'nav-link--claro' : 'text-muted hover:text-paper')}`}
+                >
+                  {location.pathname === '/perfil-general' && <span className={`nav-pill absolute inset-0 rounded-full -z-10 ${esPerfilGeneral ? 'bg-ink' : 'bg-paper'}`} />}
+                  {t('nav.generalProfile')}
+                </Link>
+              </li>
+              <li className="nav-context-divider" aria-hidden="true" />
+              {seccionesContextuales.map((seccion) => (
+                <li key={seccion.id}>
+                  <button type="button" className={`nav-link relative px-3 py-2 font-mono text-[11px] tracking-wide rounded-full transition-colors duration-300 ${esPerfilGeneral ? (idActivo === seccion.id ? 'text-ink bg-pizarra/20' : 'nav-link--claro') : (idActivo === seccion.id ? 'text-ink' : 'text-muted hover:text-paper')}`} onClick={() => irASeccion(seccion.id)}>
+                    {idActivo === seccion.id && !esPerfilGeneral && <span className="nav-pill absolute inset-0 rounded-full bg-paper -z-10" />}
+                    {t(`nav.${seccion.etiqueta}`)}
+                  </button>
+                </li>
+              ))}
               </>
             )}
           </ul>

@@ -3,10 +3,9 @@ import { ArrowLeft, ArrowRight, ExternalLink, FileText, X, ChevronLeft, ChevronR
 import { Link, useParams } from 'react-router-dom'
 import Revelar from '@/componentes/Revelar.jsx'
 import AccordionGallery from '@/componentes/AccordionGallery.jsx'
+import ScrollExpand from '@/componentes/ScrollExpand.jsx'
 import { proyectos } from '@/datos/proyectos.js'
 import { proyectoLocalizado, t, tecnologiaLocalizada, usarIdioma } from '@/composables/usarIdioma.js'
-
-const etiquetasTipo = { academico: 'academic', cliente: 'client', personal: 'personal' }
 
 export default function PaginaProyecto() {
   const idioma = usarIdioma()
@@ -18,7 +17,6 @@ export default function PaginaProyecto() {
   const siguiente = useMemo(() => indice >= 0 && indice < proyectos.length - 1 ? proyectos[indice + 1] : null, [indice])
   const [imagenModal, setImagenModal] = useState(null)
   const [indiceImagen, setIndiceImagen] = useState(0)
-  const etiquetaTipo = traducido ? etiquetasTipo[traducido.tipo] : null
   const imagenesGaleria = useMemo(() => traducido?.imagenes.map((imagen, index) => ({
     image: imagen,
     label: t('detail.screenshot', { number: index + 1 }),
@@ -66,10 +64,31 @@ export default function PaginaProyecto() {
 
   return (
     <div className="min-h-screen blueprint-bg">
-      <header className="relative overflow-hidden pt-32 pb-14 px-4 sm:px-6">
-        <Revelar className="relative max-w-4xl mx-auto"><p className="blueprint-tag">{t(`projects.${etiquetaTipo}`)}</p><h1 className="font-display font-semibold text-3xl sm:text-5xl mt-4 leading-tight text-paper break-words">{traducido.titulo}</h1><div className="flex flex-wrap gap-2 mt-6">{traducido.tecnologias.map((tecnologia) => <span key={tecnologia} className="tag">{tecnologiaLocalizada(tecnologia)}</span>)}</div></Revelar>
+      <header className="relative z-[3]">
+        <ScrollExpand
+          src={traducido.imagenes[0]}
+          alt={t('projects.preview', { title: traducido.titulo })}
+          title={traducido.titulo}
+          scrollHint={t('detail.scrollHint')}
+          startWidth={54}
+          startHeight={56}
+          startRadius={22}
+          endRadius={0}
+          mediaZoom={1.18}
+          scrollDistance={1.05}
+          holdDistance={0.24}
+          smoothing={0.09}
+          initialBrightness={0.32}
+          initialGrayscale={1}
+          initialVeilOpacity={0.58}
+          useWindowScroll
+          className="project-scroll-expand"
+        />
       </header>
-      <main className="max-w-6xl mx-auto px-4 sm:px-6 pb-20 grid sm:grid-cols-[1fr_260px] gap-10">
+      <main className="project-detail-content max-w-6xl mx-auto px-4 sm:px-6 pt-8 sm:pt-12 pb-20 grid sm:grid-cols-[1fr_260px] gap-x-10 gap-y-12">
+        <div className="sm:col-span-2 flex flex-wrap gap-2" role="group" aria-label={t('projects.keyTechnologies')}>
+          {traducido.tecnologias.map((tecnologia) => <span key={tecnologia} className="tag">{tecnologiaLocalizada(tecnologia)}</span>)}
+        </div>
         <Revelar delay={80}><p className="blueprint-tag mb-3">{t('detail.description')}</p><p className="text-muted leading-relaxed text-base sm:text-lg">{traducido.descripcion}</p></Revelar>
         <Revelar delay={160} className="space-y-6">
           <div className="panel p-5"><p className="blueprint-tag mb-4">{t('detail.demo')}</p><div className="flex flex-col gap-3">
@@ -78,7 +97,7 @@ export default function PaginaProyecto() {
           {traducido.documentos.length > 0 && <div className="panel p-5"><p className="blueprint-tag mb-4">{t('detail.documents')}</p><ul className="space-y-2.5">{traducido.documentos.map((documento) => <li key={documento.url}><a href={documento.url} target="_blank" rel="noopener" className="flex items-center gap-2 font-mono text-xs text-paper hover:text-signal transition-colors duration-300"><FileText size={14} />{documento.titulo}</a></li>)}</ul></div>}
         </Revelar>
         {traducido.imagenes.length > 0 && (
-          <Revelar className="mt-2 py-6 sm:col-span-2">
+          <Revelar className="py-4 sm:py-6 sm:col-span-2">
             <p className="blueprint-tag mb-6">{t('detail.gallery', { count: traducido.imagenes.length })}</p>
             {traducido.imagenes.length === 1 ? (
               <button type="button" onClick={() => abrirImagen(0)} className="group relative block w-full aspect-video overflow-hidden rounded-lg border border-line bg-ink text-left">

@@ -6,15 +6,15 @@ const traducciones = {
     nav: { home: 'Inicio', backHome: 'Volver al inicio', projects: 'Proyectos', profile: 'Perfil', generalProfile: 'Perfil general', skills: 'Habilidades', education: 'Formación', contact: 'Contacto', open: 'Abrir menú', close: 'Cerrar menú' },
     back: 'Volver al portafolio',
     hero: {
-      label: 'Plano / Perfil Técnico',
+      label: 'Desarrollo de software · Datos · Sistemas',
       downloadCv: 'Descargar CV',
       viewProjects: 'VER PROYECTOS',
       layers: ['Infraestructura', 'Base de Datos', 'Backend', 'Frontend'],
-      direction: 'De la interfaz a la infraestructura'
+      direction: 'Del análisis a la implementación'
     },
     projects: {
       section: 'Proyectos destacados',
-      intro: 'Aplicaciones desarrolladas durante la carrera, cubriendo desarrollo web, bases de datos, infraestructura e integración de IA.',
+      intro: 'Una selección de proyectos académicos y personales en los que participé desde la planificación y el diseño hasta la implementación, combinando desarrollo web y móvil, bases de datos, redes e integración de IA.',
       found: '{count} proyecto(s) encontrado(s)',
       none: 'No hay proyectos que coincidan con ese filtro.',
       case: 'Ver caso completo',
@@ -27,8 +27,8 @@ const traducciones = {
     },
     filters: { title: 'Filtrar', category: 'Categoría', technology: 'Tecnología', all: 'Todos', clear: 'Limpiar filtros' },
     about: {
-      title: 'Perfil y stack técnico',
-      description: 'Estudiante de cuarto año de Informática Empresarial en la Universidad de Costa Rica, con experiencia práctica en proyectos académicos y personales aplicando distintos lenguajes de programación, tecnologías web, gestores de bases de datos, sistemas operativos, herramientas de desarrollo y entornos virtualizados.',
+      title: 'Sobre mí y perfil técnico',
+      description: 'Mi formación en Informática Empresarial me permite abordar proyectos desde varias perspectivas: análisis, planificación y diagramación; desarrollo full-stack; administración de bases de datos y redes. He aplicado este enfoque en proyectos académicos y personales, participando en distintas etapas desde el diseño hasta la implementación. Ahora busco una primera oportunidad profesional donde pueda aportar al equipo y seguir creciendo.',
       skills: ['Lenguajes', 'Bases de datos', 'Frameworks / APIs', 'Herramientas'],
       education: 'Formación académica',
       studies: [
@@ -42,7 +42,7 @@ const traducciones = {
     generalProfile: {
       label: 'Más allá de TI',
       title: 'Perfil general',
-      intro: 'Mi experiencia fuera del ámbito tecnológico combina la práctica musical, los trabajos de construcción y el dibujo, junto con conocimientos básicos de instalaciones eléctricas residenciales. Son habilidades que he desarrollado en actividades académicas, de la iglesia y en tareas prácticas.',
+      intro: 'Mi experiencia fuera del ámbito tecnológico combina la práctica musical, los trabajos de construcción y el dibujo, junto con conocimientos básicos de instalaciones eléctricas residenciales. Son habilidades que he desarrollado en actividades académicas y en tareas prácticas.',
       knowledgeTitle: 'Habilidades y experiencia práctica',
       knowledge: [
         {
@@ -71,14 +71,14 @@ const traducciones = {
       motorcycleLicense: 'Motocicleta · A2'
     },
     contact: {
-      title: 'Construyamos<br> algo juntos.',
-      description: 'Estoy buscando mi primera oportunidad como desarrollador. Si mi perfil encaja con tu equipo, escríbeme — respondo rápido.'
+      title: 'Busco mi próxima<br> oportunidad profesional.',
+      description: 'Busco mi primera oportunidad profesional en desarrollo full-stack, administración de bases de datos, redes o gestión de proyectos. También me interesan la automatización y la integración de herramientas de IA. Si mi perfil encaja con una vacante de tu equipo, conversemos.'
     },
     detail: {
       description: 'Descripción',
       demo: 'Demostración',
       viewDemo: 'Ver demo',
-      noDemo: 'Demo no disponible públicamente.',
+      noDemo: 'Este proyecto no cuenta con una demo pública.',
       documents: 'Documentos',
       gallery: 'Galería de capturas ({count})',
       screenshot: 'Captura {number}',
@@ -87,6 +87,7 @@ const traducciones = {
       enlarged: 'Vista ampliada',
       previousImage: 'Foto anterior',
       nextImage: 'Siguiente foto',
+      scrollHint: 'Desliza para explorar',
       notFound: 'Proyecto no encontrado',
       missingProject: 'El proyecto que buscas no existe o fue movido.'
     },
@@ -94,7 +95,7 @@ const traducciones = {
       title: 'Página no encontrada',
       description: 'La ruta a la que intentas acceder no existe.'
     },
-    footer: 'hecho con React + Vite + Tailwind',
+    footer: 'Diseñado y desarrollado por Manuel Guzmán · React + Vite',
     logos: 'Tecnologías utilizadas',
     technologies: { virtualMachines: 'Máquinas virtuales' }
   },
@@ -103,15 +104,15 @@ const traducciones = {
     nav: { home: 'Home', backHome: 'Back to home', projects: 'Projects', profile: 'Profile', generalProfile: 'General profile', skills: 'Skills', education: 'Education', contact: 'Contact', open: 'Open menu', close: 'Close menu' },
     back: 'Back to portfolio',
     hero: {
-      label: 'Blueprint / Technical Profile',
+      label: 'Software development · Data · Systems',
       downloadCv: 'Download résumé',
       viewProjects: 'VIEW PROJECTS',
       layers: ['Infrastructure', 'Database', 'Backend', 'Frontend'],
-      direction: 'From interface to infrastructure'
+      direction: 'From analysis to implementation'
     },
     projects: {
       section: 'Featured projects',
-      intro: 'Applications developed throughout my degree, covering web development, databases, infrastructure, and AI integration.',
+      intro: 'A selection of academic and personal projects where I contributed from planning and design through implementation, combining web and mobile development, databases, networking, and AI integration.',
       found: '{count} project(s) found',
       none: 'No projects match this filter.',
       case: 'View full case study',
@@ -122,38 +123,38 @@ const traducciones = {
       client: 'Real client',
       personal: 'Personal',
       p1: {
-        title: 'SPORTRA — Sports Court Booking Platform',
-        description: 'SPORTRA is a digital platform connecting athletes with sports complexes to simplify court discovery and booking. It brings venue search, availability checks, and booking requests together, while giving complexes tools to manage their facilities and schedules. Its web and mobile experience streamlines coordination between people looking for a place to play and the venues that provide it.'
+        title: 'Sports Court Booking Platform',
+        description: 'SPORTRA is a web and mobile platform that connects athletes with sports complexes and makes it easier to find and book courts. For this personal project, I contributed from planning and design through implementation. It brings venue search, availability checks, and booking requests together, while giving each complex tools to manage its facilities and schedules.'
       },
       p2: {
         title: 'E-commerce Application for a Clothing Store',
-        description: 'An application for managing sales and business operations, with frontend and backend components. Data is modeled and managed with PostgreSQL, services are integrated through a Web API, and the database is configured in a virtualized environment with remote connections between workstations.'
+        description: 'An academic e-commerce project for a clothing store, focused on sales and business operations. I worked on frontend and backend components, PostgreSQL data modeling, Web API integration, and configuring a database in a virtualized environment with remote connections between workstations.'
       },
       p3: {
-        title: 'IP Telephony System Implementation (VoIP)',
-        description: 'Configuration of an IP telephony environment in virtual machines. The project includes deploying a call server, managing settings with Webmin, integrating clients to simulate calls between virtualized environments, and applying infrastructure, services, and network communication concepts.'
+        title: 'IP Telephony System Implementation',
+        description: 'An academic IP telephony project set up in virtual machines. I contributed to planning and configuring the call server, managing settings with Webmin, and integrating clients to simulate calls between virtualized environments. The work applies networking, infrastructure, and service concepts.'
       },
       p4: {
-        title: 'NexusStore — Management System for Small Businesses',
-        description: 'A web application for inventory and sales management in small businesses, with inventory, sales, dashboard, and reporting modules. Its Laravel backend follows a controller, service, and model architecture and integrates with the frontend through an API. It includes authentication, access control, and data isolation between businesses; Git and Docker were used during development.'
+        title: 'Management System for Small Businesses',
+        description: 'NexusStore is a personal web application for inventory and sales management in small businesses. I contributed from planning through implementation of its inventory, sales, dashboard, and reporting modules. The Laravel backend, organized into controllers, services, and models, connects to a Vue frontend through an API. It also includes authentication, access control, and data separation by business; Git and Docker supported development.'
       },
       p5: {
-        title: 'BovWeight CR — Cattle Weight Estimation System',
-        description: 'A system that estimates cattle weight from images, with a Laravel backend connected to a Vue.js frontend through an API. It includes a Python module for AI-based processing and estimation, and an Android Studio app for field image capture. Docker and Git were used during development and maintenance.'
+        title: 'Cattle Weight Estimation System',
+        description: 'An academic project to estimate cattle weight from images. I contributed to planning and building a solution that combines a Vue.js frontend, a Laravel backend connected through an API, a Python image-processing and AI estimation module, and an Android Studio app for field capture. Docker and Git were used during development.'
       },
       p6: {
         title: 'Costa Rica Multimedia Travel Guide',
-        description: 'An interactive web application for exploring Costa Rican destinations through images, audio, video, and structured data. Built entirely with native browser technologies: HTML5, CSS3, JavaScript ES6+, and the Web Components API.'
+        description: 'An academic project for exploring destinations in Costa Rica through images, audio, video, and structured data. I built the interactive web experience with native browser technologies—HTML5, CSS3, JavaScript ES6+, and Web Components.'
       },
       p7: {
-        title: 'Digital Songbook — Iglesia del Norte',
-        description: 'A multimedia web application built with Vue.js to manage and present the musical repertoire of Iglesia del Norte.'
+        title: 'Digital Songbook',
+        description: 'An academic multimedia web application built with Vue.js to manage and present the musical repertoire of Iglesia del Norte. It organizes songs and makes them available through a digital interface.'
       }
     },
     filters: { title: 'Filter', category: 'Category', technology: 'Technology', all: 'All', clear: 'Clear filters' },
     about: {
-      title: 'Profile & tech stack',
-      description: 'Fourth-year Business Informatics student at the University of Costa Rica, with hands-on experience in academic and personal projects using programming languages, web technologies, database systems, operating systems, development tools, and virtualized environments.',
+      title: 'About me & technical profile',
+      description: 'My Business Informatics studies let me approach projects from several angles: analysis, planning, and diagramming; full-stack development; database administration; and networking. I have applied this approach in academic and personal projects, contributing at different stages from design through implementation. I’m now seeking my first professional opportunity where I can contribute to a team and keep growing.',
       skills: ['Languages', 'Databases', 'Frameworks / APIs', 'Tools'],
       education: 'Education',
       studies: [
@@ -196,14 +197,14 @@ const traducciones = {
       motorcycleLicense: 'Motorcycle · A2'
     },
     contact: {
-      title: 'Let’s build<br> something together.',
-      description: 'I’m looking for my first opportunity as a developer. If my profile could be a good fit for your team, send me a message — I reply quickly.'
+      title: 'Seeking my next<br> professional opportunity.',
+      description: 'I’m seeking my first professional opportunity in full-stack development, database administration, networking, or project management. I’m also interested in automation and integrating AI tools. If my profile fits an opening on your team, let’s talk.'
     },
     detail: {
       description: 'Description',
       demo: 'Demo',
       viewDemo: 'View demo',
-      noDemo: 'No public demo available.',
+      noDemo: 'This project does not have a public demo.',
       documents: 'Documents',
       gallery: 'Screenshot gallery ({count})',
       screenshot: 'Screenshot {number}',
@@ -212,6 +213,7 @@ const traducciones = {
       enlarged: 'Enlarged image',
       previousImage: 'Previous image',
       nextImage: 'Next image',
+      scrollHint: 'Scroll to explore',
       notFound: 'Project not found',
       missingProject: 'The project you are looking for does not exist or has been moved.'
     },
@@ -219,7 +221,7 @@ const traducciones = {
       title: 'Page not found',
       description: 'The page you are trying to access does not exist.'
     },
-    footer: 'built with React + Vite + Tailwind',
+    footer: 'Designed and developed by Manuel Guzmán · React + Vite',
     logos: 'Technologies used',
     technologies: { virtualMachines: 'Virtual machines' }
   },
@@ -228,15 +230,15 @@ const traducciones = {
     nav: { home: 'Accueil', backHome: 'Retour à l’accueil', projects: 'Projets', profile: 'Profil', generalProfile: 'Profil général', skills: 'Compétences', education: 'Formation', contact: 'Contact', open: 'Ouvrir le menu', close: 'Fermer le menu' },
     back: 'Retour au portfolio',
     hero: {
-      label: 'Plan / Profil technique',
+      label: 'Développement logiciel · Données · Systèmes',
       downloadCv: 'Télécharger le CV',
       viewProjects: 'VOIR LES PROJETS',
       layers: ['Infrastructure', 'Base de données', 'Backend', 'Frontend'],
-      direction: 'De l’interface à l’infrastructure'
+      direction: 'De l’analyse à la mise en œuvre'
     },
     projects: {
       section: 'Projets à la une',
-      intro: 'Applications développées au cours de mes études, dans les domaines du développement web, des bases de données, de l’infrastructure et de l’intégration de l’IA.',
+      intro: 'Une sélection de projets académiques et personnels auxquels j’ai contribué de la planification et de la conception jusqu’à la mise en œuvre, en combinant développement web et mobile, bases de données, réseaux et intégration de l’IA.',
       found: '{count} projet(s) trouvé(s)',
       none: 'Aucun projet ne correspond à ce filtre.',
       case: 'Voir le projet complet',
@@ -247,38 +249,38 @@ const traducciones = {
       client: 'Client réel',
       personal: 'Personnel',
       p1: {
-        title: 'SPORTRA — Plateforme de réservation de terrains',
-        description: 'SPORTRA est une plateforme numérique qui met en relation les sportifs et les complexes sportifs afin de faciliter la découverte et la réservation de terrains. Elle réunit la recherche d’installations, la consultation des disponibilités et la gestion des demandes, tout en offrant aux complexes des outils pour gérer leurs espaces et leurs horaires. Son expérience web et mobile simplifie la coordination entre les personnes à la recherche d’un lieu pour pratiquer un sport et les établissements qui le proposent.'
+        title: 'Plateforme de réservation de terrains',
+        description: 'SPORTRA est une plateforme web et mobile qui met en relation les sportifs et les complexes afin de faciliter la recherche et la réservation de terrains. Pour ce projet personnel, j’ai contribué de la planification et de la conception jusqu’à la mise en œuvre. La solution réunit la recherche d’installations, la consultation des disponibilités et la gestion des demandes, et aide chaque complexe à gérer ses espaces et ses horaires.'
       },
       p2: {
         title: 'Application e-commerce pour un magasin de vêtements',
-        description: 'Application destinée à la gestion des ventes et des opérations commerciales, avec des composants frontend et backend. Les données sont modélisées et gérées avec PostgreSQL, les services sont intégrés via une Web API et la base de données est configurée dans un environnement virtualisé avec des connexions à distance entre plusieurs postes.'
+        description: 'Projet académique de commerce en ligne pour un magasin de vêtements, axé sur la gestion des ventes et des opérations commerciales. J’ai participé au développement des composants frontend et backend, à la modélisation des données avec PostgreSQL, à l’intégration via une Web API et à la configuration d’une base de données dans un environnement virtualisé avec des connexions à distance entre postes.'
       },
       p3: {
-        title: 'Mise en œuvre d’un système de téléphonie IP (VoIP)',
-        description: 'Configuration d’un environnement de téléphonie IP dans des machines virtuelles. Le projet comprend le déploiement d’un serveur d’appels, la gestion des paramètres avec Webmin, l’intégration de clients pour simuler des appels entre environnements virtualisés et la mise en pratique de notions d’infrastructure, de services et de communication réseau.'
+        title: 'Mise en œuvre d’un système de téléphonie IP',
+        description: 'Projet académique de téléphonie IP installé dans des machines virtuelles. J’ai participé à la planification et à la configuration du serveur d’appels, à la gestion des paramètres avec Webmin et à l’intégration de clients pour simuler des appels entre environnements virtualisés. Le projet met en pratique des notions de réseaux, d’infrastructure et de services.'
       },
       p4: {
-        title: 'NexusStore — Gestion pour petites entreprises',
-        description: 'Application web de gestion des stocks et des ventes pour les petits commerces, avec des modules d’inventaire, de ventes, de tableau de bord et de rapports. Le backend Laravel suit une architecture de contrôleurs, services et modèles et communique avec le frontend via une API. Le projet comprend l’authentification, le contrôle d’accès et l’isolation des données entre commerces. Git et Docker ont été utilisés pendant le développement.'
+        title: 'Gestion pour petites entreprises',
+        description: 'NexusStore est une application web personnelle de gestion des stocks et des ventes pour les petits commerces. J’ai contribué de la planification à la mise en œuvre des modules d’inventaire, de ventes, de tableau de bord et de rapports. Le backend Laravel, organisé en contrôleurs, services et modèles, communique avec le frontend Vue via une API. Le système comprend aussi l’authentification, le contrôle d’accès et la séparation des données par commerce. Git et Docker ont accompagné le développement.'
       },
       p5: {
-        title: 'BovWeight CR — Estimation du poids des bovins',
-        description: 'Système d’estimation du poids des bovins à partir d’images, avec un backend Laravel intégré au frontend Vue.js via une API. Il comprend un module Python de traitement et d’estimation par IA ainsi qu’une application Android Studio pour la capture d’images sur le terrain. Docker et Git ont été utilisés pour le développement et la maintenance.'
+        title: 'Estimation du poids des bovins',
+        description: 'Projet académique visant à estimer le poids des bovins à partir d’images. J’ai participé à la planification et au développement d’une solution réunissant un frontend Vue.js, un backend Laravel relié par API, un module Python de traitement d’images et d’estimation par IA, ainsi qu’une application Android Studio pour les prises de vue sur le terrain. Docker et Git ont été utilisés pendant le développement.'
       },
       p6: {
         title: 'Guide touristique multimédia du Costa Rica',
-        description: 'Application web interactive permettant d’explorer des destinations touristiques du Costa Rica à travers des images, de l’audio, de la vidéo et des données structurées. Elle est entièrement développée avec des technologies natives du navigateur : HTML5, CSS3, JavaScript ES6+ et l’API Web Components.'
+        description: 'Projet académique permettant d’explorer des destinations du Costa Rica à travers des images, de l’audio, de la vidéo et des données structurées. J’ai développé cette expérience web interactive avec les technologies natives du navigateur : HTML5, CSS3, JavaScript ES6+ et Web Components.'
       },
       p7: {
-        title: 'Recueil de chants numérique — Iglesia del Norte',
-        description: 'Application web multimédia développée avec Vue.js pour gérer et présenter le répertoire musical de l’Iglesia del Norte.'
+        title: 'Recueil de chants numérique',
+        description: 'Application web multimédia académique développée avec Vue.js pour gérer et présenter le répertoire musical de l’Iglesia del Norte. Elle organise les chants et en facilite la consultation depuis une interface numérique.'
       }
     },
     filters: { title: 'Filtrer', category: 'Catégorie', technology: 'Technologie', all: 'Tous', clear: 'Effacer les filtres' },
     about: {
-      title: 'Profil et technologies',
-      description: 'Étudiant en quatrième année d’informatique de gestion à l’Université du Costa Rica, avec une expérience pratique acquise dans des projets académiques et personnels utilisant différents langages de programmation, technologies web, systèmes de bases de données, systèmes d’exploitation, outils de développement et environnements virtualisés.',
+      title: 'À propos et profil technique',
+      description: 'Ma formation en informatique de gestion me permet d’aborder les projets sous plusieurs angles : analyse, planification et modélisation ; développement full-stack ; administration de bases de données ; et réseaux. J’ai appliqué cette approche dans des projets académiques et personnels, en contribuant à différentes étapes, de la conception à la mise en œuvre. Je recherche maintenant une première opportunité professionnelle pour contribuer à une équipe et continuer à progresser.',
       skills: ['Langages', 'Bases de données', 'Frameworks / API', 'Outils'],
       education: 'Formation',
       studies: [
@@ -321,14 +323,14 @@ const traducciones = {
       motorcycleLicense: 'Moto · A2'
     },
     contact: {
-      title: 'Construisons<br> quelque chose ensemble.',
-      description: 'Je recherche ma première opportunité en tant que développeur. Si mon profil correspond à votre équipe, écrivez-moi — je réponds rapidement.'
+      title: 'À la recherche de ma prochaine<br> opportunité professionnelle.',
+      description: 'Je recherche une première opportunité professionnelle en développement full-stack, administration de bases de données, réseaux ou gestion de projets. Je m’intéresse aussi à l’automatisation et à l’intégration d’outils d’IA. Si mon profil correspond à un poste dans votre équipe, parlons-en.'
     },
     detail: {
       description: 'Description',
       demo: 'Démonstration',
       viewDemo: 'Voir la démo',
-      noDemo: 'Aucune démo publique disponible.',
+      noDemo: 'Ce projet ne dispose pas de démo publique.',
       documents: 'Documents',
       gallery: 'Galerie de captures ({count})',
       screenshot: 'Capture {number}',
@@ -337,6 +339,7 @@ const traducciones = {
       enlarged: 'Image agrandie',
       previousImage: 'Image précédente',
       nextImage: 'Image suivante',
+      scrollHint: 'Défiler pour explorer',
       notFound: 'Projet introuvable',
       missingProject: 'Le projet recherché n’existe pas ou a été déplacé.'
     },
@@ -344,7 +347,7 @@ const traducciones = {
       title: 'Page introuvable',
       description: 'La page à laquelle vous essayez d’accéder n’existe pas.'
     },
-    footer: 'réalisé avec React + Vite + Tailwind',
+    footer: 'Conçu et développé par Manuel Guzmán · React + Vite',
     logos: 'Technologies utilisées',
     technologies: { virtualMachines: 'Machines virtuelles' }
   }
@@ -378,9 +381,9 @@ function actualizarIdiomaDocumento(nuevoIdioma) {
   const descripcion = document.querySelector('meta[name="description"]')
   if (descripcion) {
     descripcion.content = {
-      es: 'Manuel Guzmán — Informática Empresarial, desarrollo de software y sistemas. Portafolio de proyectos académicos.',
-      en: 'Manuel Guzmán — Business Informatics, software development, and systems. Portfolio of academic projects.',
-      fr: 'Manuel Guzmán — Informatique de gestion, développement logiciel et systèmes. Portfolio de projets académiques.'
+      es: 'Portafolio de Manuel Guzmán: desarrollo full-stack, bases de datos, redes y proyectos académicos y personales.',
+      en: 'Manuel Guzmán’s portfolio: full-stack development, databases, networking, and academic and personal projects.',
+      fr: 'Portfolio de Manuel Guzmán : développement full-stack, bases de données, réseaux et projets académiques et personnels.'
     }[nuevoIdioma]
   }
 }
@@ -421,14 +424,14 @@ export function perfilLocalizado(perfil) {
   return {
     ...perfil,
     rol: {
-      es: 'Informática Empresarial · Tecnología y Sistemas',
-      en: 'Business Informatics · Technology and Systems',
-      fr: 'Informatique de gestion · Technologie et systèmes'
+      es: 'Desarrollo Full Stack · Bases de datos · Redes',
+      en: 'Full-Stack Development · Databases · Networking',
+      fr: 'Développement full-stack · Bases de données · Réseaux'
     }[idiomaActual],
     biografia: {
-      es: 'Estudiante de cuarto año de Informática Empresarial en la Universidad de Costa Rica, con formación multidisciplinaria en tecnología, desarrollo de software, bases de datos, sistemas e infraestructura. Experiencia práctica en proyectos académicos y personales con distintos lenguajes de programación, tecnologías web, gestores de bases de datos, sistemas operativos, herramientas de desarrollo y entornos virtualizados.',
-      en: 'Fourth-year Business Informatics student at the University of Costa Rica, with multidisciplinary training in technology, software development, databases, systems, and infrastructure. Hands-on experience in academic and personal projects using various programming languages, web technologies, database management systems, operating systems, development tools, and virtualized environments.',
-      fr: 'Étudiant en quatrième année d’informatique de gestion à l’Université du Costa Rica, avec une formation pluridisciplinaire en technologie, développement logiciel, bases de données, systèmes et infrastructure. Expérience pratique dans des projets académiques et personnels utilisant divers langages de programmation, technologies web, systèmes de gestion de bases de données, systèmes d’exploitation, outils de développement et environnements virtualisés.'
+      es: 'Estudiante de cuarto año de Informática Empresarial en la UCR. Me interesa crear soluciones de principio a fin: planificar y modelar antes de desarrollar, trabajar con bases de datos y redes, y explorar la automatización y las herramientas de inteligencia artificial.',
+      en: 'Fourth-year Business Informatics student at the University of Costa Rica. I enjoy building solutions end to end: planning and modeling before development, working with databases and networks, and exploring automation and AI tools.',
+      fr: 'Étudiant en quatrième année d’informatique de gestion à l’Université du Costa Rica. J’aime concevoir des solutions de bout en bout : planifier et modéliser avant le développement, travailler avec les bases de données et les réseaux, et explorer l’automatisation et les outils d’IA.'
     }[idiomaActual],
     capasTecnicas: (perfil.capasTecnicas ?? []).map((capa, indice) => ({
       ...capa,

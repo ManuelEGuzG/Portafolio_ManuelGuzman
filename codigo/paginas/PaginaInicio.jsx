@@ -15,7 +15,7 @@ const logos = [
   ['C#', 'csharp-original'], ['HTML5', 'html5-original'], ['CSS3', 'css3-original'], ['MySQL', 'mysql-original'],
   ['PostgreSQL', 'postgresql-original'], ['SQL Server', 'microsoftsqlserver-plain'], ['MongoDB', 'mongodb-original'],
   ['Vue.js', 'vuejs-original'], ['Laravel', 'laravel-original'], ['ASP.NET', 'dotnetcore-original'], ['Git', 'git-original'],
-  ['Docker', 'docker-original'], ['Linux', 'linux-original'], ['Windows', 'windows11-original'], ['Power BI', 'powerbi-original'],
+  ['Docker', 'docker-original'], ['Linux', 'linux-plain'], ['Windows', 'windows11-original'], ['Power BI', 'powerbi-original'],
   ['Postman', 'postman-original'], ['Tailwind CSS', 'tailwindcss-original'], ['Android Studio', 'androidstudio-original']
 ]
 const filasLogos = [logos, [...logos].reverse()].map((fila) => [...fila, ...fila])
@@ -116,7 +116,7 @@ export default function PaginaInicio() {
             {filasLogos.map((fila, indiceFila) => (
               <div key={indiceFila} className={`logos-tecnologias__track ${indiceFila === 1 ? 'logos-tecnologias__track--reverse' : ''}`}>
                 {fila.map(([nombre, icono], indice) => (
-                  <div key={`${indiceFila}-${nombre}-${indice}`} className="logos-tecnologias__item"><img src={`https://cdn.jsdelivr.net/gh/devicons/devicon/icons/${icono}/${icono}.svg`} alt={tecnologiaLocalizada(nombre)} loading="lazy" /><span>{tecnologiaLocalizada(nombre)}</span></div>
+                  <div key={`${indiceFila}-${nombre}-${indice}`} className="logos-tecnologias__item"><img src={`/Imagenes/tecnologias/${icono}.svg`} alt="" aria-hidden="true" loading="eager" decoding="async" /><span>{tecnologiaLocalizada(nombre)}</span></div>
                 ))}
               </div>
             ))}

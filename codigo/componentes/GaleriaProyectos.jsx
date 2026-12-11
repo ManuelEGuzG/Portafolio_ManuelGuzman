@@ -23,6 +23,8 @@ const acentosPorTipo = {
   personal: '#3D3D3D'
 }
 
+const prioridadProyectos = { p6: 0, p5: 1, p1: 2 }
+
 const iconosPorTipo = {
   academico: BookOpen01Icon,
   cliente: BriefcaseBusinessIcon,
@@ -57,7 +59,10 @@ export default function GaleriaProyectos() {
     const coincideTecnologia = !tecnologiaActiva || proyecto.tecnologias.includes(tecnologiaActiva)
     const coincideTipo = !tipoActivo || proyecto.tipo === tipoActivo
     return coincideTecnologia && coincideTipo
-  }), [tecnologiaActiva, tipoActivo])
+  }).sort((a, b) => (
+    (prioridadProyectos[a.id] ?? 3) - (prioridadProyectos[b.id] ?? 3) ||
+    proyectos.indexOf(a) - proyectos.indexOf(b)
+  )), [tecnologiaActiva, tipoActivo])
 
   const seleccionarFiltro = (valor) => {
     scrollAntesDeFiltrar.current = window.scrollY

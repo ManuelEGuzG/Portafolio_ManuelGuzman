@@ -13,9 +13,9 @@
  */
 export const perfil = {
   nombre: 'Manuel Esteban Guzmán Gómez',
-  rol: 'Informática Empresarial · Tecnología y Sistemas',
+  rol: 'Desarrollo Full Stack · Bases de datos · Redes',
   biografia:
-    'Estudiante de cuarto año de Informática Empresarial en la Universidad de Costa Rica, con formación multidisciplinaria en tecnología, desarrollo de software, bases de datos, sistemas e infraestructura. Experiencia práctica en proyectos académicos y personales con distintos lenguajes de programación, tecnologías web, gestores de bases de datos, sistemas operativos, herramientas de desarrollo y entornos virtualizados.',
+    'Estudiante de quinto año de Informática Empresarial en la UCR. Me interesa crear soluciones de principio a fin: planificar y modelar antes de desarrollar, trabajar con bases de datos y redes, y explorar la automatización y las herramientas de inteligencia artificial.',
   correo: 'manu05gg09@gmail.com',
   ubicacion: 'Liberia, Guanacaste, Costa Rica',
   urlGithub: 'https://github.com/ManuelEGuzG',

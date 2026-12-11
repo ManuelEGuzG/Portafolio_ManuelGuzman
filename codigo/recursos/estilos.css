@@ -825,10 +825,12 @@ html[data-route-theme='light'] .route-theme-backdrop::before {
 }
 
 .logos-tecnologias__item img {
+  display: block;
+  flex: 0 0 auto;
   width: 1.35rem;
   height: 1.35rem;
   object-fit: contain;
-  opacity: 0.92;
+  opacity: 1;
 }
 
 @keyframes logos-desplazar {
