@@ -576,6 +576,88 @@ html[data-route-theme='light'] .route-theme-backdrop::before {
   border-color: #050505;
 }
 
+.skills-folders {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: 1rem;
+  row-gap: 2rem;
+}
+
+.skills-folder {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  justify-content: center;
+}
+
+.skills-folder--open {
+  z-index: 5;
+}
+
+.skills-folder-page {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.05rem;
+  margin: 0;
+  padding: 0.35rem 0.55rem;
+  list-style: none;
+  color: #050505;
+  background: #F2F2F2;
+}
+
+.skills-folder-page__item {
+  display: flex;
+  min-height: 1.15rem;
+  align-items: center;
+  gap: 0.35rem;
+  overflow: hidden;
+  color: #050505;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.6rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.skills-folder-page__item > span:last-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.skills-folder-page__logo,
+.skills-folder-page__react-logo,
+.skills-folder-page__monogram {
+  width: 1.05rem;
+  height: 1.05rem;
+  flex: 0 0 1.05rem;
+}
+
+.skills-folder-page__logo {
+  object-fit: contain;
+  filter: none;
+}
+
+.skills-folder-page__react-logo {
+  fill: #61DAFB;
+  stroke: #61DAFB;
+  stroke-width: 1.35;
+}
+
+.skills-folder-page__monogram {
+  display: grid;
+  box-sizing: border-box;
+  place-items: center;
+  border: 1px solid var(--skills-logo-color);
+  color: var(--skills-logo-color);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.48rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
 .perfil-general .blueprint-tag,
 .perfil-general .text-signal {
   color: var(--perfil-acento);
@@ -693,6 +775,11 @@ html[data-route-theme='light'] .route-theme-backdrop::before {
 }
 
 @media (max-width: 639px) {
+  .skills-folders {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 1.5rem;
+  }
+
   .perfil-general__title,
   .perfil-general__title-visual,
   .perfil-general__title-visual > .tech-text.perfil-general__title-line {
@@ -703,6 +790,12 @@ html[data-route-theme='light'] .route-theme-backdrop::before {
     align-items: flex-start;
     flex-direction: column;
     gap: 0.35rem;
+  }
+}
+
+@media (min-width: 640px) and (max-width: 1023px) {
+  .skills-folders {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 

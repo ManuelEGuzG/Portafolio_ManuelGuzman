@@ -1,5 +1,6 @@
-import { lazy, Suspense, useMemo } from 'react'
+import { lazy, Suspense, useMemo, useState } from 'react'
 import BotonMagnetico from '@/componentes/BotonMagnetico.jsx'
+import Folder from '@/componentes/Folder.jsx'
 import Revelar from '@/componentes/Revelar.jsx'
 import GaleriaProyectos from '@/componentes/GaleriaProyectos.jsx'
 import TechText from '@/componentes/TechText.jsx'
@@ -19,6 +20,127 @@ const logos = [
   ['Postman', 'postman-original'], ['Tailwind CSS', 'tailwindcss-original'], ['Android Studio', 'androidstudio-original']
 ]
 const filasLogos = [logos, [...logos].reverse()].map((fila) => [...fila, ...fila])
+
+const logosDeTecnologias = {
+  PHP: 'php-original',
+  JavaScript: 'javascript-original',
+  Python: 'python-original',
+  'C#': 'csharp-original',
+  HTML5: 'html5-original',
+  CSS3: 'css3-original',
+  MySQL: 'mysql-original',
+  PostgreSQL: 'postgresql-original',
+  'Vue.js': 'vuejs-original',
+  Laravel: 'laravel-original',
+  'Laravel Reverb': 'laravel-original',
+  'ASP.NET Core': 'dotnetcore-original',
+  Git: 'git-original',
+  Docker: 'docker-original',
+  'Android Studio': 'androidstudio-original'
+}
+
+const monogramasDeTecnologias = {
+  TypeScript: 'TS',
+  SQLite: 'SQL',
+  Ionic: 'IO',
+  'Web API': 'API',
+  VoIP: 'IP',
+  Webmin: 'WM',
+  'Máquinas virtuales': 'VM'
+}
+
+const coloresDeTecnologias = {
+  TypeScript: '#3178C6',
+  SQLite: '#003B57',
+  Ionic: '#3880FF',
+  'Web API': '#3D3D3D',
+  VoIP: '#3D3D3D',
+  Webmin: '#1976D2',
+  'Máquinas virtuales': '#3D3D3D'
+}
+
+function LogoReact() {
+  return (
+    <svg className="skills-folder-page__react-logo" viewBox="0 0 32 32" aria-hidden="true">
+      <ellipse cx="16" cy="16" rx="13" ry="5" fill="none" />
+      <ellipse cx="16" cy="16" rx="13" ry="5" fill="none" transform="rotate(60 16 16)" />
+      <ellipse cx="16" cy="16" rx="13" ry="5" fill="none" transform="rotate(120 16 16)" />
+      <circle cx="16" cy="16" r="2.2" />
+    </svg>
+  )
+}
+
+function IconoTecnologia({ nombre }) {
+  const logo = logosDeTecnologias[nombre]
+
+  if (nombre === 'React') return <LogoReact />
+  if (logo) {
+    return (
+      <img
+        className="skills-folder-page__logo"
+        src={`/Imagenes/tecnologias/${logo}.svg`}
+        alt=""
+        aria-hidden="true"
+        loading="eager"
+        decoding="async"
+      />
+    )
+  }
+
+  return (
+    <span
+      className="skills-folder-page__monogram"
+      style={{ '--skills-logo-color': coloresDeTecnologias[nombre] || '#3D3D3D' }}
+      aria-hidden="true"
+    >
+      {monogramasDeTecnologias[nombre] || nombre.slice(0, 2).toUpperCase()}
+    </span>
+  )
+}
+
+function CarpetaTecnologias({ categoria, tecnologias }) {
+  const [abierta, setAbierta] = useState(false)
+  const items = useMemo(() => [{
+    content: (
+      <ul
+        className="skills-folder-page"
+        aria-label={tecnologias.map(tecnologiaLocalizada).join(', ')}
+        aria-hidden={!abierta}
+      >
+        {tecnologias.map((tecnologia) => (
+          <li className="skills-folder-page__item" key={tecnologia}>
+            <IconoTecnologia nombre={tecnologia} />
+            <span>{tecnologiaLocalizada(tecnologia)}</span>
+          </li>
+        ))}
+      </ul>
+    )
+  }], [abierta, tecnologias])
+
+  return (
+    <div className={`skills-folder${abierta ? ' skills-folder--open' : ''}`}>
+      <Folder
+        label={categoria}
+        items={items}
+        color="#1B1B1B"
+        paperColor="#F2F2F2"
+        tabPosition="left"
+        layout="row"
+        size={1.08}
+        open={abierta}
+        onOpenChange={setAbierta}
+        draggable={false}
+        zoomOnClick={false}
+        peek={false}
+        intro={false}
+        tilt={0}
+        bounce={0}
+        speed={1.1}
+        theme="dark"
+      />
+    </div>
+  )
+}
 
 export default function PaginaInicio() {
   const idioma = usarIdioma()
@@ -89,9 +211,9 @@ export default function PaginaInicio() {
             <h2 className="font-display font-semibold text-3xl sm:text-4xl mt-3 text-paper">{t('about.title')}</h2>
             <p className="text-muted mt-4 max-w-2xl leading-relaxed">{t('about.description')}</p>
           </Revelar>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-9">
-            {habilidades.map((grupo, indice) => (
-              <Revelar key={grupo.categoria} delay={indice * 100}><div className="panel p-5 h-full"><p className="font-mono text-sm text-signal mb-4">{grupo.categoria}</p><div className="flex flex-wrap gap-1.5">{grupo.tecnologias.map((valor) => <span key={valor} className="tag">{tecnologiaLocalizada(valor)}</span>)}</div></div></Revelar>
+          <div className="skills-folders mt-20">
+            {habilidades.map((grupo) => (
+              <CarpetaTecnologias key={grupo.categoria} categoria={grupo.categoria} tecnologias={grupo.tecnologias} />
             ))}
           </div>
         </section>
