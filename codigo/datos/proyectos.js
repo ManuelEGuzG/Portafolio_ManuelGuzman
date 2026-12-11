@@ -19,7 +19,7 @@
 export const proyectos = [
   {
     id: 'p1',
-    titulo: 'SPORTRA — Plataforma de Reserva de Canchas',
+    titulo: 'Plataforma de Reserva de Canchas',
     descripcion:
       'SPORTRA es una plataforma digital que conecta a deportistas con complejos deportivos para facilitar el descubrimiento y la reserva de canchas. Reúne en un solo espacio la búsqueda de instalaciones, la consulta de disponibilidad y la gestión de solicitudes, mientras brinda a los complejos herramientas para administrar sus espacios y horarios. Su enfoque web y móvil simplifica la coordinación entre quienes buscan un espacio para practicar deporte y quienes lo ofrecen.',
     tecnologias: ['Vue.js', 'TypeScript', 'Ionic', 'Laravel', 'PHP', 'SQLite', 'MySQL', 'Laravel Reverb'],
@@ -51,7 +51,7 @@ export const proyectos = [
   },
   {
     id: 'p3',
-    titulo: 'Implementación de Sistema de Telefonía IP (VoIP)',
+    titulo: 'Implementación de Sistema de Telefonía IP',
     descripcion:
       'Configuración de un entorno de telefonía IP en máquinas virtuales. Implementación de servidor de llamadas y gestión de parámetros mediante Webmin, integración de clientes para simulación de llamadas entre entornos virtualizados, y aplicación práctica de conceptos de infraestructura, servicios y comunicación en red.',
     tecnologias: ['VoIP', 'Webmin', 'Máquinas virtuales'],
@@ -64,7 +64,7 @@ export const proyectos = [
   },
   {
     id: 'p4',
-    titulo: 'NexusStore — Sistema de Gestión para Pequeños Comercios',
+    titulo: 'Sistema de Gestión para Pequeños Comercios',
     descripcion:
       'Aplicación web para gestión de inventario y ventas de pequeños comercios, con módulos de inventario, ventas, dashboard y reportes. Backend en Laravel bajo arquitectura de controladores, servicios y modelos, integrado con el frontend mediante API. Implementación de autenticación, control de acceso y aislamiento de información entre comercios, usando Git y Docker durante el desarrollo.',
     tecnologias: ['Laravel', 'Vue.js', 'MySQL', 'Git', 'Docker'],
@@ -85,7 +85,7 @@ export const proyectos = [
   },
   {
     id: 'p5',
-    titulo: 'BovWeight CR — Sistema de Estimación de Peso de Bovinos',
+    titulo: 'Sistema de Estimación de Peso de Bovinos',
     descripcion:
       'Sistema para estimar el peso de bovinos a partir de imágenes, con backend en Laravel integrado al frontend en Vue.js mediante API. Incorpora un módulo en Python para el procesamiento/estimación con IA y una app en Android Studio para captura en campo. Uso de Docker y Git durante el desarrollo y mantenimiento del proyecto.',
     tecnologias: ['Laravel', 'Vue.js', 'MySQL', 'Docker', 'Python', 'Android Studio'],
@@ -131,7 +131,7 @@ export const proyectos = [
   },
   {
     id: 'p7',
-    titulo: 'Cancionero Digital — Iglesia del Norte',
+    titulo: 'Cancionero Digital',
     descripcion:
       'Aplicación web multimedia desarrollada con Vue.js para la gestión y presentación del repertorio musical de la Iglesia del Norte.',
     tecnologias: ['Vue.js'],

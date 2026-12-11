@@ -59,7 +59,7 @@ portfolio-vue/
     │   ├── BarraNavegacion.vue     ← Menú fijo superior con scroll-spy (solo en Inicio)
     │   ├── BarraSimple.vue         ← Barra minimalista "← Volver" (detalle y 404)
     │   ├── BarraProgreso.vue       ← Línea de progreso al navegar entre páginas
-    │   ├── SeccionInicio.vue       ← Hero: nombre, bio, badge de estado
+    │   ├── SeccionInicio.vue       ← Hero: nombre y biografía
     │   ├── PilaSistemas.vue        ← Figura 3D del Hero (capas de arquitectura)
     │   ├── GaleriaProyectos.vue    ← Orquesta filtros + tarjetas (lógica reactiva)
     │   ├── FiltroProyectos.vue     ← Botones de filtro por tecnología/categoría
@@ -89,7 +89,6 @@ portfolio-vue/
 | Quiero cambiar...                          | Edita este archivo                                          |
 | -------------------------------------------- | -------------------------------------------------------------- |
 | Mi nombre, rol, bio, correo, redes           | `codigo/datos/perfil.js`                                       |
-| El badge de estado del Hero ("Buscando...")  | `codigo/datos/perfil.js` → `estado`                             |
 | Las capas de la figura 3D del Hero           | `codigo/datos/perfil.js` → `capasTecnicas`                     |
 | Mis proyectos (título, tecnologías, etc.)    | `codigo/datos/proyectos.js`                                    |
 | El demo o repo de un proyecto                | `codigo/datos/proyectos.js` → `urlDemo` / `urlRepositorio`     |

@@ -1,9 +1,9 @@
-import { computed, ref } from 'vue'
+import { useSyncExternalStore } from 'react'
 
 const traducciones = {
   es: {
     section: 'Sec.',
-    nav: { home: 'Inicio', projects: 'Proyectos', profile: 'Perfil', generalProfile: 'Perfil general', contact: 'Contacto', open: 'Abrir menú', close: 'Cerrar menú' },
+    nav: { home: 'Inicio', backHome: 'Volver al inicio', projects: 'Proyectos', profile: 'Perfil', generalProfile: 'Perfil general', skills: 'Habilidades', education: 'Formación', contact: 'Contacto', open: 'Abrir menú', close: 'Cerrar menú' },
     back: 'Volver al portafolio',
     hero: {
       label: 'Plano / Perfil Técnico',
@@ -18,39 +18,18 @@ const traducciones = {
       found: '{count} proyecto(s) encontrado(s)',
       none: 'No hay proyectos que coincidan con ese filtro.',
       case: 'Ver caso completo',
+      moreInfo: 'Ver más información',
+      keyTechnologies: 'Tecnologías clave',
       preview: 'Vista previa de {title}',
       academic: 'Académico',
       client: 'Cliente real',
       personal: 'Personal'
     },
-    filters: { title: 'Filtrar', category: 'Categoría', technology: 'Tecnología', clear: 'Limpiar filtros' },
+    filters: { title: 'Filtrar', category: 'Categoría', technology: 'Tecnología', all: 'Todos', clear: 'Limpiar filtros' },
     about: {
       title: 'Perfil y stack técnico',
       description: 'Estudiante de cuarto año de Informática Empresarial en la Universidad de Costa Rica, con experiencia práctica en proyectos académicos y personales aplicando distintos lenguajes de programación, tecnologías web, gestores de bases de datos, sistemas operativos, herramientas de desarrollo y entornos virtualizados.',
       skills: ['Lenguajes', 'Bases de datos', 'Frameworks / APIs', 'Herramientas'],
-      practicesTitle: 'Metodologías y prácticas de desarrollo',
-      practices: [
-        {
-          title: 'Scrum y trabajo ágil',
-          description: 'Organización del trabajo en iteraciones, priorización de tareas y seguimiento del avance.'
-        },
-        {
-          title: 'Planificación',
-          description: 'Desglose de requerimientos y organización de tareas para avanzar por etapas.'
-        },
-        {
-          title: 'Fundamentos DevOps',
-          description: 'Uso de Docker y familiaridad con prácticas que conectan desarrollo y operaciones.'
-        },
-        {
-          title: 'Calidad y validación',
-          description: 'Pruebas y revisión del comportamiento para detectar errores y mejorar la confiabilidad.'
-        },
-        {
-          title: 'Modelado y diagramación',
-          description: 'Elaboración de diagramas de clases, dominio y actividades, y uso de UML y D4 para representar sistemas.'
-        }
-      ],
       education: 'Formación académica',
       studies: [
         'Bachillerato en Informática Empresarial',
@@ -115,13 +94,13 @@ const traducciones = {
       title: 'Página no encontrada',
       description: 'La ruta a la que intentas acceder no existe.'
     },
-    footer: 'hecho con Vue 3 + Vite + Tailwind',
+    footer: 'hecho con React + Vite + Tailwind',
     logos: 'Tecnologías utilizadas',
     technologies: { virtualMachines: 'Máquinas virtuales' }
   },
   en: {
     section: 'Sec.',
-    nav: { home: 'Home', projects: 'Projects', profile: 'Profile', generalProfile: 'General profile', contact: 'Contact', open: 'Open menu', close: 'Close menu' },
+    nav: { home: 'Home', backHome: 'Back to home', projects: 'Projects', profile: 'Profile', generalProfile: 'General profile', skills: 'Skills', education: 'Education', contact: 'Contact', open: 'Open menu', close: 'Close menu' },
     back: 'Back to portfolio',
     hero: {
       label: 'Blueprint / Technical Profile',
@@ -136,6 +115,8 @@ const traducciones = {
       found: '{count} project(s) found',
       none: 'No projects match this filter.',
       case: 'View full case study',
+      moreInfo: 'More information',
+      keyTechnologies: 'Key technologies',
       preview: 'Preview of {title}',
       academic: 'Academic',
       client: 'Real client',
@@ -169,34 +150,11 @@ const traducciones = {
         description: 'A multimedia web application built with Vue.js to manage and present the musical repertoire of Iglesia del Norte.'
       }
     },
-    filters: { title: 'Filter', category: 'Category', technology: 'Technology', clear: 'Clear filters' },
+    filters: { title: 'Filter', category: 'Category', technology: 'Technology', all: 'All', clear: 'Clear filters' },
     about: {
       title: 'Profile & tech stack',
       description: 'Fourth-year Business Informatics student at the University of Costa Rica, with hands-on experience in academic and personal projects using programming languages, web technologies, database systems, operating systems, development tools, and virtualized environments.',
       skills: ['Languages', 'Databases', 'Frameworks / APIs', 'Tools'],
-      practicesTitle: 'Development methods and practices',
-      practices: [
-        {
-          title: 'Scrum and Agile',
-          description: 'Organizing work into iterations, prioritizing tasks, and tracking progress.'
-        },
-        {
-          title: 'Planning',
-          description: 'Breaking down requirements and organizing tasks into manageable stages.'
-        },
-        {
-          title: 'DevOps fundamentals',
-          description: 'Using Docker and understanding practices that connect development and operations.'
-        },
-        {
-          title: 'Quality and validation',
-          description: 'Testing and reviewing behavior to find issues and improve reliability.'
-        },
-        {
-          title: 'Modeling and diagramming',
-          description: 'Creating class, domain, and activity diagrams, and using UML and D4 to represent systems.'
-        }
-      ],
       education: 'Education',
       studies: [
         'Bachelor’s degree in Business Informatics',
@@ -261,13 +219,13 @@ const traducciones = {
       title: 'Page not found',
       description: 'The page you are trying to access does not exist.'
     },
-    footer: 'built with Vue 3 + Vite + Tailwind',
+    footer: 'built with React + Vite + Tailwind',
     logos: 'Technologies used',
     technologies: { virtualMachines: 'Virtual machines' }
   },
   fr: {
     section: 'Section',
-    nav: { home: 'Accueil', projects: 'Projets', profile: 'Profil', generalProfile: 'Profil général', contact: 'Contact', open: 'Ouvrir le menu', close: 'Fermer le menu' },
+    nav: { home: 'Accueil', backHome: 'Retour à l’accueil', projects: 'Projets', profile: 'Profil', generalProfile: 'Profil général', skills: 'Compétences', education: 'Formation', contact: 'Contact', open: 'Ouvrir le menu', close: 'Fermer le menu' },
     back: 'Retour au portfolio',
     hero: {
       label: 'Plan / Profil technique',
@@ -282,6 +240,8 @@ const traducciones = {
       found: '{count} projet(s) trouvé(s)',
       none: 'Aucun projet ne correspond à ce filtre.',
       case: 'Voir le projet complet',
+      moreInfo: 'En savoir plus',
+      keyTechnologies: 'Technologies clés',
       preview: 'Aperçu de {title}',
       academic: 'Académique',
       client: 'Client réel',
@@ -315,34 +275,11 @@ const traducciones = {
         description: 'Application web multimédia développée avec Vue.js pour gérer et présenter le répertoire musical de l’Iglesia del Norte.'
       }
     },
-    filters: { title: 'Filtrer', category: 'Catégorie', technology: 'Technologie', clear: 'Effacer les filtres' },
+    filters: { title: 'Filtrer', category: 'Catégorie', technology: 'Technologie', all: 'Tous', clear: 'Effacer les filtres' },
     about: {
       title: 'Profil et technologies',
       description: 'Étudiant en quatrième année d’informatique de gestion à l’Université du Costa Rica, avec une expérience pratique acquise dans des projets académiques et personnels utilisant différents langages de programmation, technologies web, systèmes de bases de données, systèmes d’exploitation, outils de développement et environnements virtualisés.',
       skills: ['Langages', 'Bases de données', 'Frameworks / API', 'Outils'],
-      practicesTitle: 'Méthodes et pratiques de développement',
-      practices: [
-        {
-          title: 'Scrum et méthodes agiles',
-          description: 'Organisation du travail en itérations, priorisation des tâches et suivi de l’avancement.'
-        },
-        {
-          title: 'Planification',
-          description: 'Décomposition des besoins et organisation des tâches en étapes réalisables.'
-        },
-        {
-          title: 'Fondamentaux DevOps',
-          description: 'Utilisation de Docker et connaissance des pratiques reliant développement et opérations.'
-        },
-        {
-          title: 'Qualité et validation',
-          description: 'Tests et vérification du comportement pour repérer les erreurs et renforcer la fiabilité.'
-        },
-        {
-          title: 'Modélisation et diagrammes',
-          description: 'Création de diagrammes de classes, de domaine et d’activités, et utilisation d’UML et de D4 pour représenter des systèmes.'
-        }
-      ],
       education: 'Formation',
       studies: [
         'Baccalauréat en informatique de gestion',
@@ -407,14 +344,28 @@ const traducciones = {
       title: 'Page introuvable',
       description: 'La page à laquelle vous essayez d’accéder n’existe pas.'
     },
-    footer: 'réalisé avec Vue 3 + Vite + Tailwind',
+    footer: 'réalisé avec React + Vite + Tailwind',
     logos: 'Technologies utilisées',
     technologies: { virtualMachines: 'Machines virtuelles' }
   }
 }
 
 const idiomaGuardado = typeof localStorage !== 'undefined' ? localStorage.getItem('portfolio-language') : null
-export const idioma = ref(['es', 'en', 'fr'].includes(idiomaGuardado) ? idiomaGuardado : 'es')
+let idiomaActual = ['es', 'en', 'fr'].includes(idiomaGuardado) ? idiomaGuardado : 'es'
+const suscriptoresIdioma = new Set()
+
+export function obtenerIdioma() {
+  return idiomaActual
+}
+
+function suscribirIdioma(suscriptor) {
+  suscriptoresIdioma.add(suscriptor)
+  return () => suscriptoresIdioma.delete(suscriptor)
+}
+
+export function usarIdioma() {
+  return useSyncExternalStore(suscribirIdioma, obtenerIdioma, () => 'es')
+}
 
 function actualizarIdiomaDocumento(nuevoIdioma) {
   if (typeof document === 'undefined') return
@@ -434,17 +385,18 @@ function actualizarIdiomaDocumento(nuevoIdioma) {
   }
 }
 
-actualizarIdiomaDocumento(idioma.value)
+actualizarIdiomaDocumento(idiomaActual)
 
 export function cambiarIdioma(nuevoIdioma) {
   if (!traducciones[nuevoIdioma]) return
-  idioma.value = nuevoIdioma
+  idiomaActual = nuevoIdioma
   localStorage.setItem('portfolio-language', nuevoIdioma)
   actualizarIdiomaDocumento(nuevoIdioma)
+  suscriptoresIdioma.forEach((suscriptor) => suscriptor())
 }
 
 export function t(clave, variables = {}) {
-  let valor = clave.split('.').reduce((objeto, parte) => objeto?.[parte], traducciones[idioma.value])
+  let valor = clave.split('.').reduce((objeto, parte) => objeto?.[parte], traducciones[idiomaActual])
   if (typeof valor !== 'string') return clave
   for (const [nombre, reemplazo] of Object.entries(variables)) {
     valor = valor.replaceAll(`{${nombre}}`, reemplazo)
@@ -453,7 +405,7 @@ export function t(clave, variables = {}) {
 }
 
 export function proyectoLocalizado(proyecto) {
-  const traduccion = traducciones[idioma.value].projects[proyecto.id]
+  const traduccion = traducciones[idiomaActual].projects[proyecto.id]
   return traduccion
     ? { ...proyecto, titulo: traduccion.title, descripcion: traduccion.description }
     : proyecto
@@ -465,34 +417,29 @@ export function tecnologiaLocalizada(tecnologia) {
 }
 
 export function perfilLocalizado(perfil) {
-  const idiomaActual = traducciones[idioma.value]
+  const idiomaTraducido = traducciones[idiomaActual]
   return {
     ...perfil,
     rol: {
       es: 'Informática Empresarial · Tecnología y Sistemas',
       en: 'Business Informatics · Technology and Systems',
       fr: 'Informatique de gestion · Technologie et systèmes'
-    }[idioma.value],
+    }[idiomaActual],
     biografia: {
       es: 'Estudiante de cuarto año de Informática Empresarial en la Universidad de Costa Rica, con formación multidisciplinaria en tecnología, desarrollo de software, bases de datos, sistemas e infraestructura. Experiencia práctica en proyectos académicos y personales con distintos lenguajes de programación, tecnologías web, gestores de bases de datos, sistemas operativos, herramientas de desarrollo y entornos virtualizados.',
       en: 'Fourth-year Business Informatics student at the University of Costa Rica, with multidisciplinary training in technology, software development, databases, systems, and infrastructure. Hands-on experience in academic and personal projects using various programming languages, web technologies, database management systems, operating systems, development tools, and virtualized environments.',
       fr: 'Étudiant en quatrième année d’informatique de gestion à l’Université du Costa Rica, avec une formation pluridisciplinaire en technologie, développement logiciel, bases de données, systèmes et infrastructure. Expérience pratique dans des projets académiques et personnels utilisant divers langages de programmation, technologies web, systèmes de gestion de bases de données, systèmes d’exploitation, outils de développement et environnements virtualisés.'
-    }[idioma.value],
-    estado: {
-      es: 'Buscando primera oportunidad laboral',
-      en: 'Seeking my first professional opportunity',
-      fr: 'À la recherche d’une première expérience professionnelle'
-    }[idioma.value],
-    capasTecnicas: perfil.capasTecnicas.map((capa, indice) => ({
+    }[idiomaActual],
+    capasTecnicas: (perfil.capasTecnicas ?? []).map((capa, indice) => ({
       ...capa,
-      titulo: idiomaActual.hero.layers[indice]
+      titulo: idiomaTraducido.hero.layers[indice]
     }))
   }
 }
 
 export function tiposDeProyectoLocalizados(tipos) {
-  return computed(() => tipos.map((tipo) => ({
+  return tipos.map((tipo) => ({
     ...tipo,
     label: t(`projects.${{ academico: 'academic', cliente: 'client', personal: 'personal' }[tipo.value]}`)
-  })))
+  }))
 }
