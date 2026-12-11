@@ -1,6 +1,7 @@
 import { useMemo } from 'react'
 import {
   CarFront,
+  Compass,
   Hammer,
   Music2,
   Pencil,
@@ -11,10 +12,11 @@ import TechText from '@/componentes/TechText.jsx'
 import { t, usarIdioma } from '@/composables/usarIdioma.js'
 
 const iconosConocimiento = [
-  { icono: Music2, cantidad: 5 },
-  { icono: PlugZap, cantidad: 3 },
-  { icono: Hammer, cantidad: 4 },
-  { icono: Pencil, cantidad: 3 }
+  Music2,
+  PlugZap,
+  Hammer,
+  Pencil,
+  Compass
 ]
 
 const licencias = ['carLicense', 'motorcycleLicense']
@@ -22,13 +24,10 @@ const licencias = ['carLicense', 'motorcycleLicense']
 export default function PaginaPerfilGeneral() {
   const idioma = usarIdioma()
   const titulo = t('generalProfile.title')
-  const conocimientos = useMemo(() => iconosConocimiento.map((grupo, indice) => ({
+  const conocimientos = useMemo(() => iconosConocimiento.map((icono, indice) => ({
     titulo: t(`generalProfile.knowledge.${indice}.title`),
     descripcion: t(`generalProfile.knowledge.${indice}.description`),
-    icono: grupo.icono,
-    detalles: Array.from({ length: grupo.cantidad }, (_, detalle) =>
-      t(`generalProfile.knowledge.${indice}.details.${detalle}`)
-    )
+    icono
   })), [idioma])
   const formacion = useMemo(() => [
     ['Universidad de Costa Rica', '2023 — 2027', true],
@@ -92,31 +91,24 @@ export default function PaginaPerfilGeneral() {
                       {item.titulo}
                     </h3>
                     <p className="text-muted text-sm leading-relaxed mt-3">{item.descripcion}</p>
-                    <div className="flex flex-wrap gap-2 mt-4">
-                      {item.detalles.map((detalle, detalleIndice) => (
-                        <span key={`${indice}-${detalleIndice}`} className="tag text-xs">{detalle}</span>
-                      ))}
-                    </div>
                   </article>
                 </Revelar>
               )
             })}
-            <Revelar delay={620}>
+            <Revelar delay={730}>
               <article className="panel h-full p-5 sm:p-6">
                 <h3 className="perfil-general__knowledge-title font-mono text-sm text-signal">
                   <CarFront size={16} aria-hidden="true" />
                   {t('generalProfile.licensesTitle')}
                 </h3>
-                <div className="flex flex-wrap gap-2 mt-4">
-                  {licencias.map((clave) => (
-                    <span key={clave} className="tag">{t(`generalProfile.${clave}`)}</span>
-                  ))}
-                </div>
+                <p className="text-muted text-sm leading-relaxed mt-3">
+                  {licencias.map((clave) => t(`generalProfile.${clave}`)).join(' · ')}
+                </p>
               </article>
             </Revelar>
           </div>
         </Revelar>
-        <Revelar id="formacion" className="perfil-general__education mt-12 scroll-mt-28" delay={700}>
+        <Revelar id="formacion" className="perfil-general__education mt-12 scroll-mt-28" delay={820}>
           <h2 className="font-display font-semibold text-2xl sm:text-3xl text-paper">{t('about.education')}</h2>
           <div className="perfil-general__education-divider" />
           <ol className="perfil-general__timeline">

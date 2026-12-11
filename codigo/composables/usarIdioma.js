@@ -47,23 +47,23 @@ const traducciones = {
       knowledge: [
         {
           title: 'Música',
-          description: 'Toco varios instrumentos y he desarrollado esta práctica participando en actividades de la iglesia y académicas.',
-          details: ['Piano', 'Bajo', 'Guitarra', 'Batería', 'Ukelele']
+          description: 'Practico música y tengo experiencia tocando distintos instrumentos.'
         },
         {
           title: 'Instalaciones eléctricas residenciales',
           description: 'Conocimientos básicos de circuitos eléctricos para una vivienda y de conexiones domésticas.',
-          details: ['Tomacorrientes', 'Bombillos', 'Uniones eléctricas']
         },
         {
           title: 'Construcción y obra gris',
           description: 'Experiencia práctica en distintas tareas de construcción y acabado de espacios.',
-          details: ['Colocación de cerámica', 'Pisos', 'Repello', 'Pintura de paredes']
         },
         {
           title: 'Dibujo artístico',
           description: 'Realizo dibujos a lápiz en blanco y negro, principalmente de paisajes.',
-          details: ['Lápiz', 'Blanco y negro', 'Paisajes']
+        },
+        {
+          title: 'Turismo y atención al visitante',
+          description: 'Conocimientos de decoración y ambientación de espacios, junto con trato cordial y atención a visitantes.'
         }
       ],
       licensesTitle: 'Licencias de conducir',
@@ -168,28 +168,28 @@ const traducciones = {
     generalProfile: {
       label: 'Beyond IT',
       title: 'General profile',
-      intro: 'My experience beyond technology combines music, construction work and drawing, along with basic knowledge of residential electrical installations. I have developed these skills through academic and church activities, as well as hands-on tasks.',
+      intro: 'My experience beyond technology includes music, construction work, drawing, and basic knowledge of residential electrical installations. I have developed these skills through academic learning and hands-on tasks.',
       knowledgeTitle: 'Practical skills and experience',
       knowledge: [
         {
           title: 'Music',
-          description: 'I play several instruments and have developed this practice through church and academic activities.',
-          details: ['Piano', 'Bass', 'Guitar', 'Drums', 'Ukulele']
+          description: 'I practice music and have experience playing a range of instruments.'
         },
         {
           title: 'Residential electrical installations',
-          description: 'Basic knowledge of household electrical circuits and residential connections.',
-          details: ['Outlets', 'Light bulbs', 'Wire connections']
+          description: 'Basic knowledge of household electrical circuits and residential connections.'
         },
         {
           title: 'Construction and masonry',
-          description: 'Hands-on experience with different construction and space-finishing tasks.',
-          details: ['Tile installation', 'Flooring', 'Plastering', 'Wall painting']
+          description: 'Hands-on experience with different construction and space-finishing tasks.'
         },
         {
           title: 'Artistic drawing',
-          description: 'I draw landscapes in pencil and black and white.',
-          details: ['Pencil', 'Black and white', 'Landscapes']
+          description: 'I create pencil drawings, mainly black-and-white landscapes.'
+        },
+        {
+          title: 'Tourism and visitor service',
+          description: 'Knowledge of decorating and preparing spaces, along with welcoming visitors and providing courteous service.'
         }
       ],
       licensesTitle: 'Driving licenses',
@@ -294,28 +294,28 @@ const traducciones = {
     generalProfile: {
       label: 'Au-delà de l’informatique',
       title: 'Profil général',
-      intro: 'Mon expérience en dehors du domaine technologique associe la pratique musicale, les travaux de construction et le dessin, ainsi que des connaissances de base en installations électriques résidentielles. J’ai développé ces compétences lors d’activités académiques et à l’église, ainsi qu’à travers des tâches pratiques.',
+      intro: 'Mon expérience en dehors du domaine technologique comprend la musique, les travaux de construction, le dessin et des connaissances de base en installations électriques résidentielles. J’ai développé ces compétences dans le cadre de ma formation et par des activités pratiques.',
       knowledgeTitle: 'Compétences et expérience pratique',
       knowledge: [
         {
           title: 'Musique',
-          description: 'Je joue de plusieurs instruments et ai développé cette pratique lors d’activités à l’église et académiques.',
-          details: ['Piano', 'Basse', 'Guitare', 'Batterie', 'Ukulélé']
+          description: 'Je pratique la musique et sais jouer de plusieurs instruments.'
         },
         {
           title: 'Installations électriques résidentielles',
-          description: 'Connaissances de base des circuits électriques domestiques et des raccordements pour une maison.',
-          details: ['Prises', 'Ampoules', 'Raccordements électriques']
+          description: 'Connaissances de base des circuits électriques domestiques et des raccordements pour une maison.'
         },
         {
           title: 'Construction et gros œuvre',
-          description: 'Expérience pratique dans différentes tâches de construction et de finition des espaces.',
-          details: ['Pose de carrelage', 'Sols', 'Enduit', 'Peinture des murs']
+          description: 'Expérience pratique dans différentes tâches de construction et de finition des espaces.'
         },
         {
           title: 'Dessin artistique',
-          description: 'Je réalise principalement des paysages au crayon, en noir et blanc.',
-          details: ['Crayon', 'Noir et blanc', 'Paysages']
+          description: 'Je réalise des dessins au crayon, principalement des paysages en noir et blanc.'
+        },
+        {
+          title: 'Tourisme et accueil des visiteurs',
+          description: 'Connaissances en décoration et aménagement d’espaces, ainsi qu’en accueil et relation avec les visiteurs.'
         }
       ],
       licensesTitle: 'Permis de conduire',

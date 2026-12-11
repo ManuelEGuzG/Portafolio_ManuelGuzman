@@ -10,6 +10,7 @@ export const gruposTecnicos = [
   {
     indiceEtiqueta: 2,
     tecnologias: [
+      'React',
       'Vue.js',
       'Laravel',
       'Laravel Reverb',
